@@ -62,3 +62,5 @@ everything runs without AWS credentials. Set `SDC_CLASSIFIER=bedrock` to use the
 - Disclose AI-assisted commits in the PR description; the author must be able to explain every line.
 - No real client data, no secrets in the repo, no model keys in notebooks or logs.
 - Every PR that changes prompts or retrieval runs the offline eval before merging (Sprint 4 gate).
+
+<!-- git push test: 2026-12-28T07:12Z -->
