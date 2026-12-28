@@ -1,0 +1,5 @@
+[
+  {"break_id": "BRK-0001", "trade_id": "TRD-10001", "counterparty": "Acme Custody", "description": "Counterparty SSI shows a different custodian BIC than our standing instruction."},
+  {"break_id": "BRK-0002", "trade_id": "TRD-10002", "counterparty": "Blue Harbor Capital", "description": "Block trade allocation missing for two sub-accounts."},
+  {"break_id": "BRK-0003", "trade_id": "TRD-10003", "counterparty": "Northwind Brokers", "description": "Confirmation price 101.25 differs from booked price 101.20."}
+]
